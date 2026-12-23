@@ -27,13 +27,19 @@
       content="Desenvolvimento de sites personalizados para empresas. Transforme sua presença digital.">
 
   <meta content="Desenvolvimento de sites profissionais e personalizados para empresas." name="description"/>
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
  </head>
  <body>
+    <div id="scroll-progress" aria-hidden="true"></div>
+    <div id="site-intro" aria-hidden="true">
+    <div class="intro-logo">AV<span>.</span></div>
+    <div class="intro-line"></div>
+    <div class="intro-name">ARTHUR VILLELA</div>
+</div>
   <header class="header">
    <div class="container navbar">
     <a class="logo" href="#inicio">
@@ -69,6 +75,7 @@
   </header>
   <main>
    <section class="hero" id="inicio">
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
     <div class="container hero-layout">
      <div class="hero-content">
       <div class="hero-label">
@@ -84,9 +91,10 @@
         .
        </span>
       </h1>
-      <h2>
-       Desenvolvo sites para empresas.
-      </h2>
+      <h2 class="typing-title">
+    <span id="typing-text">Desenvolvo sites para empresas.</span>
+    <span class="typing-cursor" aria-hidden="true">|</span>
+</h2>
       <p>
        Estudante de Sistemas de Informação,
                 trabalho com criação e modernização
@@ -452,7 +460,10 @@
     </a>
    </div>
   </footer>
-  <script src="script.js?v=3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js?v=4"></script>
   </script>
 
 <a
